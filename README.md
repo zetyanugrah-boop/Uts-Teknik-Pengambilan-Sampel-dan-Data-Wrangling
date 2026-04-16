@@ -1,0 +1,1 @@
+# Uts-Teknik-Pengambilan-Sampel-dan-Data-Wrangling
